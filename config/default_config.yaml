@@ -1,0 +1,5 @@
+run_script:
+  package_or_path: px_isaacsim_urdf_importer
+  relative_file: scripts/run_simulation.py
+sim_robot_interface:
+  class_path: px_isaacsim_urdf_importer.sim_robot_interface.SimRobotInterface

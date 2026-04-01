@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Omniverse
+*.usd
+*.usda
+*.usdc
+*.usdz
+*.etli
+*.thumbs
+
+# Custom config files
+config/
+!config/default_config.yaml
